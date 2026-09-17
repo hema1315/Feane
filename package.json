@@ -1,0 +1,35 @@
+{
+  "name": "my-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/base": "^5.0.0-beta.70",
+    "@mui/icons-material": "^7.3.4",
+    "@mui/material": "^5.18.0",
+    "@mui/x-date-pickers": "^8.19.0",
+    "@reduxjs/toolkit": "^2.10.1",
+    "@types/react": "^19.2.2",
+    "fg-loadcss": "^3.1.0",
+    "react": "^17.0.2",
+    "react-devtools": "^7.0.1",
+    "react-dom": "^17.0.2",
+    "react-redux": "^7.2.9",
+    "react-router": "^7.9.4",
+    "react-router-dom": "^5.3.4",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "parcel-bundler": "^1.12.5"
+  }
+}
